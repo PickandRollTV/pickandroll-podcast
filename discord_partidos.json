@@ -309,5 +309,15 @@
       "https://pickandroll.tv/barca-fenerbahce-77-83-cronica-euroliga/"
     ],
     "final": true
+  },
+  "30553-145": {
+    "thread": "1577685515447042128",
+    "start": "2026-12-03T19:45:00+00:00",
+    "competition": "Euroliga",
+    "rival": [
+      "madrid"
+    ],
+    "news": [],
+    "final": false
   }
 }
