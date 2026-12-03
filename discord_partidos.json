@@ -318,7 +318,9 @@
     "rival": [
       "madrid"
     ],
-    "news": [],
-    "final": false
+    "news": [
+      "https://pickandroll.tv/real-madrid-barca-cronica-euroliga-j15/"
+    ],
+    "final": true
   }
 }
