@@ -322,5 +322,18 @@
       "https://pickandroll.tv/real-madrid-barca-cronica-euroliga-j15/"
     ],
     "final": true
+  },
+  "30562-86": {
+    "thread": "1578637625059840020",
+    "start": "2026-12-06T11:00:00+00:00",
+    "competition": "Liga Endesa",
+    "rival": [
+      "fiatc",
+      "girona"
+    ],
+    "news": [
+      "https://pickandroll.tv/previa-jornada-10-liga-endesa/"
+    ],
+    "final": false
   }
 }
