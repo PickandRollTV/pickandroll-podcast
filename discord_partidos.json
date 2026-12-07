@@ -354,7 +354,9 @@
       "ilerna",
       "lleida"
     ],
-    "news": [],
+    "news": [
+      "https://pickandroll.tv/barca-lleida-previa-liga-endesa-j11/"
+    ],
     "final": false
   }
 }
