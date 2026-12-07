@@ -345,5 +345,16 @@
       "https://pickandroll.tv/stanley-whittaker-deja-girona/"
     ],
     "final": true
+  },
+  "30562-91": {
+    "thread": "1579363832520777798",
+    "start": "2026-12-08T11:00:00+00:00",
+    "competition": "Liga Endesa",
+    "rival": [
+      "ilerna",
+      "lleida"
+    ],
+    "news": [],
+    "final": false
   }
 }
