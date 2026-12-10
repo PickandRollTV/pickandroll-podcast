@@ -363,5 +363,19 @@
       "https://pickandroll.tv/barca-lleida-105-75-cronica-liga-endesa/"
     ],
     "final": true
+  },
+  "30553-160": {
+    "thread": "1580581266703646961",
+    "start": "2026-12-11T19:45:00+00:00",
+    "competition": "Euroliga",
+    "rival": [
+      "mozzart",
+      "partizan"
+    ],
+    "news": [
+      "https://pickandroll.tv/partizan-barca-previa-euroliga/",
+      "https://pickandroll.tv/penarroya-partizan-analisis-euroliga/"
+    ],
+    "final": false
   }
 }
