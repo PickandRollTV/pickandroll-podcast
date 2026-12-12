@@ -384,5 +384,21 @@
       "https://pickandroll.tv/partizan-barca-cronica-euroliga-j16/"
     ],
     "final": true
+  },
+  "30562-108": {
+    "thread": "1581283174112301076",
+    "start": "2026-12-13T18:00:00+00:00",
+    "competition": "Liga Endesa",
+    "rival": [
+      "burgos",
+      "pablo",
+      "recoletas",
+      "salud"
+    ],
+    "news": [
+      "https://pickandroll.tv/previa-jornada-12-liga-endesa/",
+      "https://pickandroll.tv/burgos-barca-previa-liga-endesa-j12/"
+    ],
+    "final": false
   }
 }
