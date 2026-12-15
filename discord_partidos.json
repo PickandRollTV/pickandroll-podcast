@@ -407,5 +407,18 @@
       "https://pickandroll.tv/clasificacion-liga-endesa-jornada-12/"
     ],
     "final": true
+  },
+  "30553-169": {
+    "thread": "1582389648414478488",
+    "start": "2026-12-16T19:30:00+00:00",
+    "competition": "Euroliga",
+    "rival": [
+      "baskonia",
+      "kosner"
+    ],
+    "news": [
+      "https://pickandroll.tv/baskonia-barca-analisis-rival-euroliga/"
+    ],
+    "final": false
   }
 }
