@@ -420,5 +420,15 @@
       "https://pickandroll.tv/baskonia-barca-analisis-rival-euroliga/"
     ],
     "final": true
+  },
+  "30553-180": {
+    "thread": "1583120214697189517",
+    "start": "2026-12-18T19:45:00+00:00",
+    "competition": "Euroliga",
+    "rival": [
+      "virtus bologna"
+    ],
+    "news": [],
+    "final": false
   }
 }
