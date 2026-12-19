@@ -431,5 +431,18 @@
     ],
     "news": [],
     "final": true
+  },
+  "30562-115": {
+    "thread": "1583788544776863777",
+    "start": "2026-12-20T16:00:00+00:00",
+    "competition": "Liga Endesa",
+    "rival": [
+      "bilbao",
+      "surne"
+    ],
+    "news": [
+      "https://pickandroll.tv/surne-bilbao-barca-previa-directo/"
+    ],
+    "final": false
   }
 }
