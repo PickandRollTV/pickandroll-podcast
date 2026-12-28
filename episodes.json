@@ -592,5 +592,23 @@
     "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2937412151-e9025b01.jpg",
     "cover_key": "e9025b01",
     "resultado": "94-82"
+  },
+  {
+    "guid": "twitch:2970478239",
+    "source": "twitch",
+    "vod_id": "2970478239",
+    "title": "🏀 BARÇA - REAL MADRID EN DIRECTO | Liga Endesa J14 | El Clásico en el Palau | ¡VUELVE PICKANDROLLTV!",
+    "description": "Directo completo en Twitch: https://www.twitch.tv/videos/2970478239\nCanal de YouTube: https://www.youtube.com/@PickandRollTV",
+    "published": "2026-12-27T19:04:01+00:00",
+    "duration": 16824,
+    "image": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/b3085237c53fb680054c_pickandrolltv_318779641828_1798398236//thumb/thumb0-0x0.jpg",
+    "link": "https://www.twitch.tv/videos/2970478239",
+    "audio_url": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/twitch-2970478239/v2970478239.mp3",
+    "audio_bytes": 336499604,
+    "audio_type": "audio/mpeg",
+    "recorte": "Saludo en 6:08: 3:09 De Samarretas que volan. | 3:11 De confiar en la quie... | 3:17 ...o el 2003, el 2010. | 3:31 Som Santanaris. | 3:33 Buenas tardes, amigos, amigas. | 6:08 Bienvenidos a Pick and Roll.",
+    "audio_calidad": 3,
+    "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2970478239-700cfb71.jpg",
+    "cover_key": "700cfb71"
   }
 ]
