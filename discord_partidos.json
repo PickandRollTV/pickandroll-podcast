@@ -485,5 +485,19 @@
       "https://pickandroll.tv/sekulic-gibson-clasico-no-hay-rendicion/"
     ],
     "final": true
+  },
+  "30553-196": {
+    "thread": "1587435283211878483",
+    "start": "2026-12-30T17:30:00+00:00",
+    "competition": "Euroliga",
+    "rival": [
+      "anadolu",
+      "efes"
+    ],
+    "news": [
+      "https://pickandroll.tv/previa-jornada-20-euroliga-horarios/",
+      "https://pickandroll.tv/efes-barca-previa-directo-euroliga/"
+    ],
+    "final": false
   }
 }
