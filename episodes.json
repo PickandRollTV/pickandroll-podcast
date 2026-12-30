@@ -629,5 +629,23 @@
     "audio_calidad": 3,
     "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2973221701-0e05d56d.jpg",
     "cover_key": "0e05d56d"
+  },
+  {
+    "guid": "twitch:2973366830",
+    "source": "twitch",
+    "vod_id": "2973366830",
+    "title": "ANADOLU EFES vs BARÇA EN DIRECTO 🔥 ¡Final en Estambul para Sekulic! | Euroliga | PickandRollTV",
+    "description": "Directo completo en Twitch: https://www.twitch.tv/videos/2973366830\nCanal de YouTube: https://www.youtube.com/@PickandRollTV",
+    "published": "2026-12-30T19:35:49+00:00",
+    "duration": 3987,
+    "image": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/65bf094460d7b00c2154_pickandrolltv_318810979428_1798659344//thumb/thumb0-0x0.jpg",
+    "link": "https://www.twitch.tv/videos/2973366830",
+    "audio_url": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/twitch-2973366830/v2973366830.mp3",
+    "audio_bytes": 79742053,
+    "audio_type": "audio/mpeg",
+    "recorte": "Saludo en 11:35: 14:46 Hablando claro. | 14:51 Pero, Mónica, como no sé | 14:53 cómo no pueden coincidir. | 14:55 Me refiero a las actuaciones. | 14:57 Es que es una vergüenza. | 14:59 No, no, no, es...",
+    "audio_calidad": 3,
+    "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2973366830-0e05d56d.jpg",
+    "cover_key": "0e05d56d"
   }
 ]
