@@ -627,8 +627,9 @@
     "audio_type": "audio/mpeg",
     "recorte": "Saludo en 5:50: 3:10 De samarretas que volen. | 3:12 De confiar en la quie. | 3:14 El 2003, el 2010, | 3:23 Som que... Som centenaris. | 3:35 Un escut. | 5:50 Buenas tardes, bienvenidos amigos, amigas de Pican Roll.",
     "audio_calidad": 3,
-    "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2973221701-0e05d56d.jpg",
-    "cover_key": "0e05d56d"
+    "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2973221701-978620f9.jpg",
+    "cover_key": "978620f9",
+    "resultado": "101-75"
   },
   {
     "guid": "twitch:2973366830",
