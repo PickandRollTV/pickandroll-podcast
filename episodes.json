@@ -611,5 +611,23 @@
     "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2970478239-119a9e92.jpg",
     "cover_key": "119a9e92",
     "resultado": "89-107"
+  },
+  {
+    "guid": "twitch:2973221701",
+    "source": "twitch",
+    "vod_id": "2973221701",
+    "title": "ANADOLU EFES vs BARÇA EN DIRECTO 🔥 ¡Final en Estambul para Sekulic! | Euroliga | PickandRollTV",
+    "description": "Directo completo en Twitch: https://www.twitch.tv/videos/2973221701\nCanal de YouTube: https://www.youtube.com/@PickandRollTV",
+    "published": "2026-12-30T16:47:03+00:00",
+    "duration": 9403,
+    "image": "https://static-cdn.jtvnw.net/cf_vods/d3stzm2eumvgb4/5125c9740c853457ebf7_pickandrolltv_318809055716_1798649217//thumb/thumb0-0x0.jpg",
+    "link": "https://www.twitch.tv/videos/2973221701",
+    "audio_url": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/twitch-2973221701/v2973221701.mp3",
+    "audio_bytes": 188046248,
+    "audio_type": "audio/mpeg",
+    "recorte": "Saludo en 5:50: 3:10 De samarretas que volen. | 3:12 De confiar en la quie. | 3:14 El 2003, el 2010, | 3:23 Som que... Som centenaris. | 3:35 Un escut. | 5:50 Buenas tardes, bienvenidos amigos, amigas de Pican Roll.",
+    "audio_calidad": 3,
+    "cover": "https://pickandrolltv.github.io/pickandroll-podcast/docs/episodios/twitch-2973221701-0e05d56d.jpg",
+    "cover_key": "0e05d56d"
   }
 ]
