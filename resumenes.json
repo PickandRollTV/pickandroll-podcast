@@ -118,5 +118,17 @@
       "miniatura.jpg": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973366830/miniatura.jpg",
       "datos.json": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973366830/datos.json"
     }
+  },
+  "2973221701": {
+    "estado": "listo",
+    "titulo": "RESUMEN ANADOLU EFES 101-75 BARÇA ¡Final en Estambul para Sekulic! | Euroliga | PickandRollTV",
+    "marcador": "ANADOLU EFES 101-75 BARÇA ¡Final en Estambul para Sekulic!",
+    "creado": "2026-12-31T00:15:06.945740+00:00",
+    "archivos": {
+      "resumen.mp4": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973221701/resumen.mp4",
+      "short.mp4": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973221701/short.mp4",
+      "miniatura.jpg": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973221701/miniatura.jpg",
+      "datos.json": "https://github.com/PickandRollTV/pickandroll-podcast/releases/download/resumen-2973221701/datos.json"
+    }
   }
 }
