@@ -504,5 +504,19 @@
       "https://pickandroll.tv/barca-efes-tiros-de-dos-encajados-euroliga/"
     ],
     "final": true
+  },
+  "30562-140": {
+    "thread": "1588891644294467665",
+    "start": "2027-01-03T18:00:00+00:00",
+    "competition": "Liga Endesa",
+    "rival": [
+      "baskonia",
+      "kosner"
+    ],
+    "news": [
+      "https://pickandroll.tv/jornada-16-liga-endesa-barca-baskonia/",
+      "https://pickandroll.tv/analisis-rival-baskonia-barca/"
+    ],
+    "final": false
   }
 }
